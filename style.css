@@ -264,6 +264,8 @@ body {
     display: flex;
   flex-direction: column;
   height: 100%;
+  box-shadow: 0 4px 12px rgba(120, 70, 200, 0.35), 
+            0 0 18px rgba(140, 90, 255, 0.45);
 }
 
 .product-card:hover {
@@ -451,6 +453,14 @@ body {
   
   .social-links {
     justify-content: center;
+  }
+  .home-btn{
+    position: absolute;
+    top: 0;
+    left: 0;
+    animation: none;
+    border-radius: 0 0 50%;
+    background: linear-gradient(135deg, #ffffff, #e2e8f0);
   }
 }
 
